@@ -5,7 +5,6 @@ typedef struct {
     int id;
     int tempoChegada;
     int duracao;
-    int prioridade;
     int tempoRestante;
     int inicio;
     int termino;
