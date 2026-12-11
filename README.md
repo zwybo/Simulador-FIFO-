@@ -5,8 +5,6 @@ Trabalho teórico-prático da disciplina **Estrutura de Dados** (2º período)
 Curso Superior de Tecnologia em Sistemas para Internet
 Professor: Jonas Pontes
 
-**Grupo 6** — Francisco Cainã e _[adicione aqui os demais integrantes]_
-
 ---
 
 ## Sumário
