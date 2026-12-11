@@ -1,0 +1,12 @@
+Quantidade de processos: P1 - chegada e duracao: P2 - chegada e duracao: P3 - chegada e duracao: P4 - chegada e duracao: P5 - chegada e duracao: 
+Ordem de execucao: P1 P2 P3 P4 P5 
+
+PID | Cheg | Dur | Ini | Term | Turn | Esp | Resp
+P1  | 0    | 5   | 0   | 5    | 5    | 0   | 0   
+P2  | 1    | 3   | 5   | 8    | 7    | 4   | 4   
+P3  | 2    | 8   | 8   | 16   | 14   | 6   | 6   
+P4  | 3    | 2   | 16  | 18   | 15   | 13  | 13  
+P5  | 20   | 4   | 20  | 24   | 4    | 0   | 0   
+
+Media Espera: 4.60 | Media Turnaround: 9.00 | Media Resposta: 4.60 | Vazao: 0.2083
+Gantt: | P1 (0-5) | P2 (5-8) | P3 (8-16) | P4 (16-18) | P5 (20-24) |
